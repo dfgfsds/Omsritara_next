@@ -1,105 +1,118 @@
 import Head from "next/head";
 
 export default function HomeIndex() {
+    const shareImage = "https://www.omsritara.in/banner1.jpg";
 
-    const organizationSchema = {
+    const faqSchema = {
         "@context": "https://schema.org",
-        "@type": "Organization",
-        "@id": "https://www.omsritara.in/#organization",
-        "name": "Omsritara",
-        "legalName": "Anandat Bhavati Private Limited",
-        "url": "https://www.omsritara.in/",
-        "logo": {
-            "@type": "ImageObject",
-            "url": "https://www.omsritara.in/logo.png"
-        },
-        "image": "https://www.omsritara.in/images/home-banner.jpg",
-        "description": "Omsritara is a trusted spiritual healing and holistic wellness organization offering spiritually energized healing crystals, Reiki certification courses, spiritual healing services, meditation, Akashic Records, crystal healing and holistic education under the guidance of Guru Matha.",
-        "foundingLocation": {
-            "@type": "Place",
-            "name": "Chennai, Tamil Nadu, India"
-        },
-        "founder": {
-            "@type": "Person",
-            "name": "Guru Matha",
-            "jobTitle": "Ambal Upasaki, Reiki Master & Spiritual Healer",
-            "description": "Guru Matha guides Omsritara through authentic spiritual teachings, Reiki, meditation and holistic healing practices."
-        },
-        "brand": {
-            "@type": "Brand",
-            "name": "Omsritara"
-        },
-        "email": "info@omsritara.in",
-        "telephone": "+91-7092372555",
-        "areaServed": [
+        "@type": "FAQPage",
+        "mainEntity": [
             {
-                "@type": "Country",
-                "name": "India"
+                "@type": "Question",
+                "name": "Why choose Omsritara for spiritual healing and Reiki training?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Omsritara, operating under Anandat Bhavati Private Limited, is a spiritual wellness centre guided by Guru Matha. We provide authentic spiritual healing services, Reiki certification courses, holistic wellness programs, and spiritually energized products. Our approach brings traditional practices, learning opportunities, and personal guidance together for people exploring spiritual well-being."
+                }
             },
             {
-                "@type": "Place",
-                "name": "Worldwide"
-            }
-        ],
-        "availableLanguage": [
-            "English",
-            "Tamil"
-        ],
-        "sameAs": [
-            "https://www.facebook.com/omsritarafoundation/",
-            "https://www.facebook.com/omsritaraenglish",
-            "https://www.instagram.com/omsritara",
-            "https://www.instagram.com/om_sritara_satsang",
-            "https://www.youtube.com/@OMSRITARA_",
-            "https://www.youtube.com/@OmsritaraSatsang",
-            "https://www.linkedin.com/company/omsritara-satsang/about/",
-            "https://x.com/omsritara"
-        ],
-        "contactPoint": [
+                "@type": "Question",
+                "name": "Are all products at Omsritara personally energized by Guru Matha?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Our healing crystals, bracelets, rings, pendants, Rudraksha malas, pendulums, Yantras, and other spiritual products are ethically sourced, spiritually cleansed, energized through sacred rituals, and personally energized by Guru Matha before dispatch. Product preparation is part of our effort to respect the traditions and intentions associated with each item."
+                }
+            },
             {
-                "@type": "ContactPoint",
-                "contactType": "Customer Support",
-                "telephone": "+91-7092372555",
-                "email": "info@omsritara.in",
-                "availableLanguage": [
-                    "English",
-                    "Tamil"
-                ],
-                "areaServed": "Worldwide"
+                "@type": "Question",
+                "name": "What spiritual healing services and courses does Omsritara offer?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Our offerings include Reiki Healing, Reiki certification, Crystal Healing, Chakra Healing, Akashic Records, Angel Reiki, Shamballa Reiki, Lama Fera, Quantum Healing, Pendulum Dowsing, Sujok Therapy, Numerology, Meditation, Spiritual Counseling, Aura Cleansing, Energy Healing, Thanthrigam (Tantra), Shamanism, and more than 24 certified spiritual courses. Programs are available in Tamil and English."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "Can I learn Reiki and spiritual healing online from anywhere?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Yes. Students across India and worldwide can join Omsritara's online Reiki certification, spiritual healing courses, and holistic wellness programs. Learning includes guided lessons, practical demonstrations, study materials, and certification, allowing you to study remotely. Explore course details to understand the learning format before enrolling."
+                }
+            },
+            {
+                "@type": "Question",
+                "name": "What makes Omsritara different from other spiritual wellness centres?",
+                "acceptedAnswer": {
+                    "@type": "Answer",
+                    "text": "Omsritara brings traditional spiritual practices and practical learning together under Guru Matha's guidance. Students can choose from 24+ certified courses, online and offline learning formats, personalized guidance, and holistic wellness services. This range allows learners and spiritual seekers to explore options that suit their interests and stage of learning."
+                }
             }
         ]
     };
-    const websiteSchema = {
+
+    const graphSchema = {
         "@context": "https://schema.org",
-        "@type": "WebSite",
-        "@id": "https://www.omsritara.in/#website",
-        "url": "https://www.omsritara.in/",
-        "name": "Omsritara",
-        "alternateName": "Om Sri Tara",
-        "description": "Omsritara offers healing crystals, spiritual products, Reiki training, spiritual healing services, holistic wellness programs and certified spiritual courses.",
-        "inLanguage": "en-IN",
-        "publisher": {
-            "@id": "https://www.omsritara.in/#organization"
-        }
-    };
-    const webpageSchema = {
-        "@context": "https://schema.org",
-        "@type": "WebPage",
-        "@id": "https://www.omsritara.in/#webpage",
-        "url": "https://www.omsritara.in/",
-        "name": "Reiki Courses, Crystal Healing & Spiritual Healing in Chennai",
-        "headline": "Explore Spiritual Products, Healing Crystals & Reiki Courses Online",
-        "description": "Explore Reiki courses, crystal healing and spiritual healing in Chennai. Learn practical healing techniques and discover a holistic path to inner wellness.",
-        "isPartOf": {
-            "@id": "https://www.omsritara.in/#website"
-        },
-        "about": {
-            "@id": "https://www.omsritara.in/#organization"
-        },
-        "publisher": {
-            "@id": "https://www.omsritara.in/#organization"
-        },
-        "inLanguage": "en-IN"
+        "@graph": [
+            {
+                "@type": "WebSite",
+                "@id": "https://www.omsritara.in/#website",
+                "url": "https://www.omsritara.in/",
+                "name": "Omsritara",
+                "description": "Explore spiritual products, healing crystals, Reiki training, spiritual healing services and certified spiritual courses at Omsritara.",
+                "publisher": {
+                    "@id": "https://www.omsritara.in/#organization"
+                },
+                "inLanguage": "en-IN"
+            },
+            {
+                "@type": "Organization",
+                "@id": "https://www.omsritara.in/#organization",
+                "name": "Omsritara",
+                "legalName": "Anandat Bhavati Private Limited",
+                "url": "https://www.omsritara.in/",
+                "email": "info@omsritara.com",
+                "telephone": [
+                    "+91 7092973555",
+                    "+91 7092372555"
+                ],
+                "address": {
+                    "@type": "PostalAddress",
+                    "streetAddress": "46, Giri Road, Satyamurthy Nagar, T. Nagar",
+                    "addressLocality": "Chennai",
+                    "addressRegion": "Tamil Nadu",
+                    "postalCode": "600017",
+                    "addressCountry": "IN"
+                },
+                "contactPoint": [
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+91 7092973555",
+                        "contactType": "customer support",
+                        "availableLanguage": "English"
+                    },
+                    {
+                        "@type": "ContactPoint",
+                        "telephone": "+91 7092372555",
+                        "contactType": "customer support",
+                        "availableLanguage": "Tamil"
+                    }
+                ]
+            },
+            {
+                "@type": "WebPage",
+                "@id": "https://www.omsritara.in/#webpage",
+                "url": "https://www.omsritara.in/",
+                "name": "Spiritual Products, Healing Crystals & Reiki Courses | Omsritara",
+                "description": "Shop healing crystals and spiritual products at Omsritara. Explore Reiki training, spiritual healing services and certified courses online and in Chennai.",
+                "isPartOf": {
+                    "@id": "https://www.omsritara.in/#website"
+                },
+                "about": {
+                    "@id": "https://www.omsritara.in/#organization"
+                },
+                "inLanguage": "en-IN"
+            }
+        ]
     };
 
     const localBusinessSchema = {
@@ -264,7 +277,7 @@ export default function HomeIndex() {
         "@id": "https://www.omsritara.in/#products",
         "name": "Omsritara Spiritual Products",
         "url": "https://www.omsritara.in/shop",
-        "image": "https://www.omsritara.in/images/home-banner.jpg",
+        "image": shareImage,
         "description": "Explore Omsritara's collection of healing crystals, crystal bracelets, crystal rings, pendants, Rudraksha malas, meditation accessories and spiritually energized products prepared under the guidance of Guru Matha.",
         "brand": {
             "@id": "https://www.omsritara.in/#organization"
@@ -328,100 +341,109 @@ export default function HomeIndex() {
         }
     };
 
-    const schemas = [
-        organizationSchema,
-        websiteSchema,
-        webpageSchema,
+    const additionalSchemas = [
         localBusinessSchema,
         breadcrumbSchema,
         serviceSchema,
         productCollectionSchema
     ];
+
     return (
         <>
             <Head>
                 {/* Primary Meta */}
-                <title>Reiki Courses, Crystal Healing & Spiritual Healing in Chennai</title>
+                <title>Spiritual Products, Healing Crystals &amp; Reiki Courses | Omsritara</title>
                 <meta
                     name="description"
-                    content="Explore Reiki courses, crystal healing and spiritual healing in Chennai. Learn practical healing techniques and discover a holistic path to inner wellness"
+                    content="Shop healing crystals and spiritual products at Omsritara. Explore Reiki training, spiritual healing services and certified courses online and in Chennai."
                 />
-                <meta name="keywords" content="Omsritara, Om Sri Tara, spiritual healing, healing crystals, Reiki healing, Reiki training, Reiki courses, Reiki classes Chennai, spiritual wellness, holistic wellness, energy healing, crystal healing, chakra healing, spiritual courses, spiritual products, healing crystals online, Reiki certification, spiritual healing Chennai, holistic healing Chennai, meditation, spiritual guidance, Guru Matha" />
+                <meta
+                    name="keywords"
+                    content="spiritual products online, healing crystals online, online crystal shop, buy healing crystals online, Reiki training, Reiki courses Chennai, spiritual healing Chennai, spiritual wellness centre, holistic healing, crystal jewellery, gemstone bracelets, Rudraksha malas, chakra healing products, meditation accessories, spiritual courses online, certified spiritual courses, Reiki certification courses, spiritual guidance, energy healing, Omsritara"
+                />
                 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-                {/* Author: Omsritara */}
+
+                {/* Author / Publisher / Copyright / Language */}
                 <meta name="author" content="Omsritara" />
-
-                {/* Publisher - */}
                 <meta name="publisher" content="Anandat Bhavati Private Limited" />
-
-                {/* Copyright */}
                 <meta name="copyright" content="© 2026 Omsritara" />
+                <meta httpEquiv="content-language" content="en-IN" />
 
-                {/* Language */}
-                <meta http-equiv="content-language" content="en-IN" />
-
-
-                {/* Robots */}
-                <meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1" />
-
-                {/* Canonical */}
+                {/* Canonical & Image Src */}
                 <link rel="canonical" href="https://www.omsritara.in/" />
+                <link rel="image_src" href={shareImage} />
 
                 {/* Theme Color */}
                 <meta name="theme-color" content="#a5291b" />
 
-                {/* Mobile Optimization  */}
+                {/* Mobile Optimization */}
                 <meta name="apple-mobile-web-app-capable" content="yes" />
                 <meta name="apple-mobile-web-app-title" content="Omsritara" />
                 <meta name="apple-mobile-web-app-status-bar-style" content="default" />
                 <meta name="mobile-web-app-capable" content="yes" />
 
-                {/* Open Graph  */}
+                {/* Open Graph */}
                 <meta property="og:type" content="website" />
+                <meta property="og:locale" content="en_IN" />
                 <meta property="og:site_name" content="Omsritara" />
-                <meta property="og:title" content="Reiki Courses, Crystal Healing & Spiritual Healing in Chennai" />
-                <meta property="og:description" content="Explore spiritually energized healing crystals, Reiki certification courses, crystal jewellery, meditation, Akashic Records, and holistic healing services guided by Guru Matha." />
+                <meta property="og:title" content="Spiritual Products, Healing Crystals & Reiki Courses | Omsritara" />
+                <meta
+                    property="og:description"
+                    content="Explore healing crystals, spiritual products, Reiki training, spiritual healing services and certified courses at Omsritara."
+                />
                 <meta property="og:url" content="https://www.omsritara.in/" />
-                <meta property="og:image" content="https://www.omsritara.in/images/home-banner.jpg" />
+                <meta property="og:image" content={shareImage} />
                 <meta property="og:image:width" content="1200" />
                 <meta property="og:image:height" content="630" />
-                <meta property="og:image:alt" content="Omsritara healing crystals, spiritual healing and Reiki training" />
-                <meta property="og:locale" content="en_IN" />
+                <meta property="og:image:alt" content="Omsritara spiritual products, healing crystals and Reiki courses" />
 
-                {/* Twitter Card  */}
+                {/* Twitter Card */}
                 <meta name="twitter:card" content="summary_large_image" />
-                <meta name="twitter:title" content="Reiki Courses, Crystal Healing & Spiritual Healing in Chennai" />
-                <meta name="twitter:description" content="Authentic healing crystals, Reiki certification, spiritual healing services, crystal jewellery and holistic wellness programs from Omsritara." />
-                <meta name="twitter:image" content="https://www.omsritara.in/images/home-banner.jpg" />
-                <meta name="twitter:image:alt" content="Omsritara spiritual healing, healing crystals and Reiki training" />
+                <meta name="twitter:title" content="Spiritual Products, Healing Crystals & Reiki Courses | Omsritara" />
+                <meta
+                    name="twitter:description"
+                    content="Discover healing crystals, spiritual products, Reiki training and spiritual healing services at Omsritara."
+                />
+                <meta name="twitter:image" content={shareImage} />
+                <meta name="twitter:image:alt" content="Omsritara spiritual products, healing crystals and Reiki courses" />
 
                 {/* Contact */}
-
                 <meta name="contact" content="info@omsritara.in" />
                 <meta name="reply-to" content="info@omsritara.in" />
                 <meta name="owner" content="Anandat Bhavati Private Limited" />
 
-
-                {/* Geographic  */}
+                {/* Geographic */}
                 <meta name="geo.region" content="IN-TN" />
                 <meta name="geo.placename" content="Chennai, Tamil Nadu" />
 
-                {/* Referrer  */}
+                {/* Referrer & Format Detection */}
                 <meta name="referrer" content="strict-origin-when-cross-origin" />
-
-                {/* <Format Detection  */}
                 <meta name="format-detection" content="+91 7092973555" />
 
-
-
-                {/* Structured Data */}
+                {/* Structured Data: FAQPage */}
                 <script
                     type="application/ld+json"
                     dangerouslySetInnerHTML={{
-                        __html: JSON.stringify(schemas)
+                        __html: JSON.stringify(faqSchema),
+                    }}
+                />
+
+                {/* Structured Data: WebSite, Organization, WebPage Graph */}
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify(graphSchema),
+                    }}
+                />
+
+                {/* Additional Structured Data */}
+                <script
+                    type="application/ld+json"
+                    dangerouslySetInnerHTML={{
+                        __html: JSON.stringify(additionalSchemas),
                     }}
                 />
             </Head>
         </>
-    )
+    );
 }

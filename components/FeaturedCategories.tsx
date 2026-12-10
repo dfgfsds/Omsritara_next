@@ -52,7 +52,8 @@ export default function FeaturedCategories() {
         </div>
 
         <p className="text-black p-2 md:p-4 md:mx-24 mx-2 my-4 text-center">
-          Explore our wide range of authentic crystal jewellery and energy stones, including healing pendants, gemstone bracelets, chakra pendulums, and raw crystals. Omsritara offers the best online crystal shop experience with handpicked, Reiki-energised products selected for mindful crystal enthusiasts.
+          Explore our collection of authentic crystal jewellery and energy stones at Om Sri Tara, featuring healing pendants, gemstone bracelets, chakra pendulums, and raw crystals. As an online crystal shop, we offer carefully handpicked, Reiki-energised products for crystal enthusiasts seeking meaningful additions to their spiritual practices, meditation, and mindful living.
+
         </p>
 
         {/* CAROUSEL */}
