@@ -94,6 +94,9 @@ export default function CategoriesProduct({ category }) {
                 {category.og_image_alt && (
                     <meta property="og:image:alt" content={category.og_image_alt} />
                 )}
+                {category.og_image_type && (
+                    <meta property="og:image:type" content={category.og_image_type} />
+                )}
                 <meta property="og:url" content={category.og_url || url} />
                 {category.og_locale && (
                     <meta property="og:locale" content={category.og_locale} />
