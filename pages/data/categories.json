@@ -3774,18 +3774,687 @@
     {
         "name": "yanthirams-and-chakra",
         "slug": "yanthirams-and-chakra",
-        "seo_title": "  Yanthirams & Chakra Healing Crystals | Omsritara",
-        "seo_description": " Shop spiritual yanthirams and chakra healing crystals in Chennai. Energized tools for prosperity, protection, and energy alignment.",
-        "seo_keywords": "Spiritual yanthirams, chakra healing crystals, energized yantras Chennai, prosperity spiritual tools, protection crystals India, energy alignment tools, Omsritara yanthirams.",
-        "banner_image": "https://www.omsritara.in/banner2.jpg"
+        "seo_title": "Yantrams & Chakra Crystals Online India | OMSRITARA",
+        "seo_description": "Explore traditional yantrams, Sri Yantra designs and chakra crystal sets at OMSRITARA for worship, meditation and spiritual collections.",
+        "seo_keywords": "Yanthirams and Chakra Healing Crystals, yanthiram online India, yantra online India, yantrams online, Hindu yantras, Sri Yantra, Shree Yantram, Kubera Yantram, Vastu yantras, sacred geometric symbols, spiritual symbols, chakra healing crystals, chakra crystals online India, seven chakra healing set, 7 chakra stones, chakra balancing stones, root chakra stones, sacral chakra crystals, solar plexus chakra stones, heart chakra crystals, throat chakra stones, third eye chakra crystals, crown chakra stones, chakra meditation, meditation crystals, crystal meditation accessories, energy balancing crystals, spiritual crystals online India, traditional worship accessories, spiritual products online Chennai, yantra shop Chennai, chakra crystals Chennai, chakra healing products India",
+        "banner_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "category_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "pageTitle": "Yanthirams and Chakra Healing Crystals",
+        "canonical_url": "https://www.omsritara.in/categories/yanthirams-and-chakra",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "og_type": "website",
+        "og_site_name": "OMSRITARA",
+        "og_title": "Yantrams & Chakra Crystals Online India | OMSRITARA",
+        "og_description": "Explore traditional yantrams, Sri Yantra designs and chakra crystal sets at OMSRITARA for worship, meditation and spiritual collections.",
+        "og_url": "https://www.omsritara.in/categories/yanthirams-and-chakra",
+        "og_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "og_image_alt": "OMSRITARA decorative category banner",
+        "og_locale": "en_IN",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Yantrams & Chakra Crystals Online India | OMSRITARA",
+        "twitter_description": "Explore traditional yantrams, Sri Yantra designs and chakra crystal sets at OMSRITARA for worship, meditation and spiritual collections.",
+        "twitter_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "twitter_image_alt": "OMSRITARA decorative category banner",
+        "image_src": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "schema": {
+            "name": "Yantrams and Chakra Crystal Collection",
+            "description": "Explore traditional Hindu yantras, Sri Yantra designs, chakra crystal sets and spiritual accessories for worship, meditation and personal collections.",
+            "itemListName": "Yanthirams and Chakra Healing Crystals",
+            "items": [
+                "SHREE YANTRAM",
+                "KUBERA YANTRAM FRAME",
+                "7 CHAKRA STONES WITH BLACK BOX"
+            ]
+        },
+        "schemas": [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "@id": "https://www.omsritara.in/categories/yanthirams-and-chakra#collection",
+                "url": "https://www.omsritara.in/categories/yanthirams-and-chakra",
+                "name": "Yantrams and Chakra Crystal Collection",
+                "headline": "Yanthirams and Chakra Healing Crystals",
+                "description": "Explore traditional Hindu yantras, Sri Yantra designs, chakra crystal sets and spiritual accessories for worship, meditation and personal collections.",
+                "inLanguage": "en-IN",
+                "image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+                "isPartOf": {
+                    "@type": "WebSite",
+                    "@id": "https://www.omsritara.in/#website",
+                    "name": "OMSRITARA",
+                    "url": "https://www.omsritara.in/"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "@id": "https://www.omsritara.in/#organization",
+                    "name": "Anandat Bhavati Private Limited",
+                    "url": "https://www.omsritara.in/"
+                },
+                "breadcrumb": {
+                    "@id": "https://www.omsritara.in/categories/yanthirams-and-chakra#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://www.omsritara.in/categories/yanthirams-and-chakra#itemlist"
+                }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "@id": "https://www.omsritara.in/categories/yanthirams-and-chakra#itemlist",
+                "name": "Yanthirams and Chakra Healing Crystals",
+                "url": "https://www.omsritara.in/categories/yanthirams-and-chakra",
+                "numberOfItems": 3,
+                "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "item": {
+                            "@type": "Product",
+                            "name": "SHREE YANTRAM",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "priceCurrency": "INR",
+                                "price": "3500.00",
+                                "seller": {
+                                    "@type": "Organization",
+                                    "name": "OMSRITARA"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "item": {
+                            "@type": "Product",
+                            "name": "KUBERA YANTRAM FRAME",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "priceCurrency": "INR",
+                                "price": "3500.00",
+                                "seller": {
+                                    "@type": "Organization",
+                                    "name": "OMSRITARA"
+                                }
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "item": {
+                            "@type": "Product",
+                            "name": "7 CHAKRA STONES WITH BLACK BOX",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "priceCurrency": "INR",
+                                "price": "3000.00",
+                                "seller": {
+                                    "@type": "Organization",
+                                    "name": "OMSRITARA"
+                                }
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "@id": "https://www.omsritara.in/categories/yanthirams-and-chakra#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://www.omsritara.in/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Categories",
+                        "item": "https://www.omsritara.in/categories"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Yanthirams and Chakra Healing Crystals",
+                        "item": "https://www.omsritara.in/categories/yanthirams-and-chakra"
+                    }
+                ]
+            }
+        ],
+        "h1": "Yanthirams and Chakra Healing Crystals",
+        "content_html": "<div class=\"space-y-6 text-gray-700 leading-relaxed\"><p class=\"text-base md:text-lg text-gray-600\">Yantras and chakra-associated crystals represent different traditions of personal spirituality. Hindu yantras are sacred geometric symbols used in worship and contemplation, while chakra stones are commonly selected as meditation objects. OMSRITARA brings these interests together through traditional worship accessories and crystal collections. When exploring Yanthiram online India, consider the design, material and traditional significance before purchasing.</p><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Explore traditional worship choices with Yanthiram online India</h2><p>Yantras feature geometric arrangements such as triangles, circles, central points and lotus patterns. Each design has associations within particular spiritual traditions. Sri Yantra holds significance in Sri Vidya traditions and is used for worship and contemplation. Vastu yantras are traditionally selected by people who follow specific Vastu practices.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">What to compare for choosing to buy Yanthiram online India for worship</h2><p>When selecting a yantra, identify its name, design and customary purpose. Check the product description for material, dimensions and engraving details. These details help you understand the item and determine whether it suits your prayer space, altar or personal practice.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Find meaningful design through to buy Yantra spiritual products online</h2><p>Some buyers explore different yantras based on their devotional traditions, Vastu preferences or interest in sacred geometry. When browsing <a href=\"https://www.omsritara.in/shop\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">Yanthiram spiritual products online India</a>, understanding the traditional significance and intended use of each design can help you choose a suitable option.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Understand chakra association to choose Chakra healing crystals online</h2><p>The seven-chakra concept comes from certain Indian spiritual traditions and describes seven energy centres. Contemporary crystal practices associate different stones and colours with these centres. These associations reflect spiritual beliefs and personal practices, not scientifically established medical effects.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Explore the seven-centre concept with Chakra healing crystals online</h3><p class=\"mb-3\">A seven chakra healing set generally combines stones associated with the seven centres:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li><strong>Root chakra stones:</strong> Commonly associated with red and dark shades.</li><li><strong>Sacral chakra crystals:</strong> Traditionally represented by orange tones.</li><li><strong>Solar plexus chakra stones:</strong> Often associated with yellow crystals.</li><li><strong>Heart chakra crystals:</strong> Commonly linked with green and pink stones.</li><li><strong>Throat chakra stones:</strong> Frequently represented by blue shades.</li><li><strong>Third eye chakra crystals:</strong> Often associated with indigo.</li><li><strong>Crown chakra stones:</strong> Commonly represented by violet, white or clear crystals.</li></ul><p>These colour associations can vary between crystal traditions and practitioners.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Choose personal practice through Chakra healing crystals online India</h3><p>Buying a Chakra healing crystals online collection may appeal to people who prefer coordinated stones for meditation. Before ordering, check the included crystal types, quantities and sizes. Also, verify whether the listing includes a storage pouch or guidance booklet. These details help you understand the contents of a seven chakra healing set before purchasing.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Compare &amp; Buy Chakra crystals online India for meditation &amp; display</h3><p>Chakra balancing stones are selected for different personal preferences, including meditation, collecting and decorative display. When browsing <a href=\"https://www.omsritara.in/\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">Chakra crystals shop in Chennai</a>, consider the natural appearance, stone variety and available product formats. Natural inclusions and colour variations may occur between individual specimens.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Match Chakra crystals online India to your preferred stone format</h3><p class=\"mb-3\">Different crystal formats offer different display options:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li><strong>Tumbled stones:</strong> Compact pieces suitable for small arrangements.</li><li><strong>Polished stones:</strong> Smooth surfaces that highlight colour and texture.</li><li><strong>Raw crystals:</strong> Natural shapes with less uniform finishes.</li><li><strong>Crystal points and clusters:</strong> Larger display pieces for dedicated spaces.</li></ul><p>Consider your available space and preferred appearance when choosing meditation crystals.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Create a calm display with Chakra crystals shop in Chennai</h3><p>Crystal placement can reflect your meditation routine, room arrangement or personal preference. Keep stones on stable surfaces and follow appropriate care instructions for their materials. People who practise chakra meditation may arrange stones according to the sequence used in their chosen tradition. This creates a personal setting for reflection.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Find traditional choices at Spiritual products shop in Chennai</h3><p>A specialist store can help shoppers explore devotional objects and crystal accessories together. At a Spiritual products shop Chennai, buyers can learn about product names, traditional associations and available designs before making a selection.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Explore worship accessories at a Spiritual products Online India</h4><p>Collections may include Hindu yantras, Sri Yantra designs, Vastu yantras and other traditional worship accessories. Consider the recipient's devotional preferences when choosing a gift, and check whether the design is suitable for the intended prayer or display space.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Compare crystal collections at a Spiritual products shop Chennai</h4><p>People exploring spiritual crystals online India may be interested in individual stones, chakra sets and crystal meditation accessories. Compare the listed contents and product descriptions to find energy balancing crystals that suit your preferences and budget. A Spiritual products shop Chennai can also help you understand available product options before purchasing.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Plan Yantra online Chennai around design and use</h4><p>A yantra's geometry, name and traditional significance are important considerations when selecting a design. For <a href=\"https://www.omsritara.in/\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">Yantra online shop in Chennai</a>, compare product photographs with their descriptions and confirm that the listed symbol matches your intended choice.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Check product details during Yantra online shopping India</h4><p>Look for clear images, accurate dimensions, material descriptions and relevant care instructions. If a design is associated with a particular worship tradition, check its description or ask the seller for clarification when choosing a Yantra online shop Chennai option.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Choose a suitable option with Yantra online shopping Chennai</h4><p>For an altar or prayer shelf, consider the available space and visibility of the design. Those interested in study or contemplation may prefer a format that is easy to view. Comparing the available options makes it easier to select a yantra that suits your personal requirements.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Bring your yantra and crystal collection together</h4><p class=\"mb-3\">Yantras and chakra-associated stones represent different spiritual traditions and personal practices. Whether you are exploring a Sri Yantra, a seven chakra healing set or individual meditation crystals, understanding their traditional associations can help you make an informed choice.</p><p>OMSRITARA brings together traditional yantras and chakra crystal collections for those looking for Yanthiram online India and Chakra crystals online India. Explore the available designs and crystal varieties to find products that suit your devotional interests, meditation practices or personal collection.</p></div></div>",
+        "sections": [
+            {
+                "level": "h1",
+                "heading": "Yanthirams and Chakra Healing Crystals",
+                "paragraphs": [
+                    "Yantras and chakra-associated crystals represent different traditions of personal spirituality. Hindu yantras are sacred geometric symbols used in worship and contemplation, while chakra stones are commonly selected as meditation objects. OMSRITARA brings these interests together through traditional worship accessories and crystal collections. When exploring Yanthiram online India, consider the design, material and traditional significance before purchasing."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Explore traditional worship choices with Yanthiram online India",
+                "paragraphs": [
+                    "Yantras feature geometric arrangements such as triangles, circles, central points and lotus patterns. Each design has associations within particular spiritual traditions. Sri Yantra holds significance in Sri Vidya traditions and is used for worship and contemplation. Vastu yantras are traditionally selected by people who follow specific Vastu practices."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "What to compare for choosing to buy Yanthiram online India for worship",
+                "paragraphs": [
+                    "When selecting a yantra, identify its name, design and customary purpose. Check the product description for material, dimensions and engraving details. These details help you understand the item and determine whether it suits your prayer space, altar or personal practice."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Find meaningful design through to buy Yantra spiritual products online",
+                "paragraphs": [
+                    "Some buyers explore different yantras based on their devotional traditions, Vastu preferences or interest in sacred geometry. When browsing [Yanthiram spiritual products online India](https://www.omsritara.in/shop), understanding the traditional significance and intended use of each design can help you choose a suitable option."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Understand chakra association to choose Chakra healing crystals online",
+                "paragraphs": [
+                    "The seven-chakra concept comes from certain Indian spiritual traditions and describes seven energy centres. Contemporary crystal practices associate different stones and colours with these centres. These associations reflect spiritual beliefs and personal practices, not scientifically established medical effects."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Explore the seven-centre concept with Chakra healing crystals online",
+                "paragraphs": [
+                    "A seven chakra healing set generally combines stones associated with the seven centres:"
+                ],
+                "items": [
+                    "Root chakra stones: Commonly associated with red and dark shades.",
+                    "Sacral chakra crystals: Traditionally represented by orange tones.",
+                    "Solar plexus chakra stones: Often associated with yellow crystals.",
+                    "Heart chakra crystals: Commonly linked with green and pink stones.",
+                    "Throat chakra stones: Frequently represented by blue shades.",
+                    "Third eye chakra crystals: Often associated with indigo.",
+                    "Crown chakra stones: Commonly represented by violet, white or clear crystals."
+                ],
+                "closingParagraph": "These colour associations can vary between crystal traditions and practitioners."
+            },
+            {
+                "level": "h3",
+                "heading": "Choose personal practice through Chakra healing crystals online India",
+                "paragraphs": [
+                    "Buying a Chakra healing crystals online collection may appeal to people who prefer coordinated stones for meditation. Before ordering, check the included crystal types, quantities and sizes. Also, verify whether the listing includes a storage pouch or guidance booklet. These details help you understand the contents of a seven chakra healing set before purchasing."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Compare & Buy Chakra crystals online India for meditation & display",
+                "paragraphs": [
+                    "Chakra balancing stones are selected for different personal preferences, including meditation, collecting and decorative display. When browsing [Chakra crystals shop in Chennai](https://www.omsritara.in/), consider the natural appearance, stone variety and available product formats. Natural inclusions and colour variations may occur between individual specimens."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Match Chakra crystals online India to your preferred stone format",
+                "paragraphs": [
+                    "Different crystal formats offer different display options:"
+                ],
+                "items": [
+                    "Tumbled stones: Compact pieces suitable for small arrangements.",
+                    "Polished stones: Smooth surfaces that highlight colour and texture.",
+                    "Raw crystals: Natural shapes with less uniform finishes.",
+                    "Crystal points and clusters: Larger display pieces for dedicated spaces."
+                ],
+                "closingParagraph": "Consider your available space and preferred appearance when choosing meditation crystals."
+            },
+            {
+                "level": "h3",
+                "heading": "Create a calm display with Chakra crystals shop in Chennai",
+                "paragraphs": [
+                    "Crystal placement can reflect your meditation routine, room arrangement or personal preference. Keep stones on stable surfaces and follow appropriate care instructions for their materials. People who practise chakra meditation may arrange stones according to the sequence used in their chosen tradition. This creates a personal setting for reflection."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Find traditional choices at Spiritual products shop in Chennai",
+                "paragraphs": [
+                    "A specialist store can help shoppers explore devotional objects and crystal accessories together. At a Spiritual products shop Chennai, buyers can learn about product names, traditional associations and available designs before making a selection."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Explore worship accessories at a Spiritual products Online India",
+                "paragraphs": [
+                    "Collections may include Hindu yantras, Sri Yantra designs, Vastu yantras and other traditional worship accessories. Consider the recipient's devotional preferences when choosing a gift, and check whether the design is suitable for the intended prayer or display space."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Compare crystal collections at a Spiritual products shop Chennai",
+                "paragraphs": [
+                    "People exploring spiritual crystals online India may be interested in individual stones, chakra sets and crystal meditation accessories. Compare the listed contents and product descriptions to find energy balancing crystals that suit your preferences and budget. A Spiritual products shop Chennai can also help you understand available product options before purchasing."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Plan Yantra online Chennai around design and use",
+                "paragraphs": [
+                    "A yantra's geometry, name and traditional significance are important considerations when selecting a design. For [Yantra online shop in Chennai](https://www.omsritara.in/), compare product photographs with their descriptions and confirm that the listed symbol matches your intended choice."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Check product details during Yantra online shopping India",
+                "paragraphs": [
+                    "Look for clear images, accurate dimensions, material descriptions and relevant care instructions. If a design is associated with a particular worship tradition, check its description or ask the seller for clarification when choosing a Yantra online shop Chennai option."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Choose a suitable option with Yantra online shopping Chennai",
+                "paragraphs": [
+                    "For an altar or prayer shelf, consider the available space and visibility of the design. Those interested in study or contemplation may prefer a format that is easy to view. Comparing the available options makes it easier to select a yantra that suits your personal requirements."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Bring your yantra and crystal collection together",
+                "paragraphs": [
+                    "Yantras and chakra-associated stones represent different spiritual traditions and personal practices. Whether you are exploring a Sri Yantra, a seven chakra healing set or individual meditation crystals, understanding their traditional associations can help you make an informed choice.",
+                    "OMSRITARA brings together traditional yantras and chakra crystal collections for those looking for Yanthiram online India and Chakra crystals online India. Explore the available designs and crystal varieties to find products that suit your devotional interests, meditation practices or personal collection."
+                ]
+            }
+        ]
     },
     {
         "name": "healing-sticks-and-towers",
         "slug": "healing-sticks-and-towers",
-        "seo_title": " Healing Crystal Towers & Wands | Omsritara",
-        "seo_description": " Shop crystal towers, healing sticks, and energy wands for meditation and chakra balance. Genuine Reiki crystals with secure shipping.",
-        "seo_keywords": "Crystal towers, healing crystal wands, energy sticks for meditation, chakra balance towers, Reiki crystal tools India, Omsritara healing sticks.",
-        "banner_image": "https://www.omsritara.in/banner2.jpg"
+        "seo_title": "Crystal Towers & Healing Wands Online India | OMSRITARA",
+        "seo_description": "Explore natural crystal towers and healing wands at OMSRITARA. Compare gemstone varieties, designs and spiritual tools for meditation and gifting.",
+        "seo_keywords": "healing crystal towers, crystal towers online India, crystal wands online India, healing crystals online India, natural crystal towers, healing crystal sticks, crystal healing sticks, crystal obelisks, natural healing stones, healing gemstones, natural crystal stones, crystal energy tools, spiritual healing crystals, crystal points, polished gemstone towers, raw crystal points, Reiki crystal tools, meditation crystal tools, chakra balancing crystals, energy work crystals, crystal wands for meditation, spiritual meditation tools, crystal tower price, crystal wand price, crystal shop Chennai, healing crystals Chennai, spiritual products online India, crystal gifts",
+        "banner_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "category_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "pageTitle": "Healing Crystal Towers and Energy Wands online shop India",
+        "canonical_url": "https://www.omsritara.in/categories/healing-sticks-and-towers",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "og_type": "website",
+        "og_locale": "en_IN",
+        "og_site_name": "OMSRITARA",
+        "og_title": "Crystal Towers & Healing Wands Online India | OMSRITARA",
+        "og_description": "Explore natural crystal towers and healing wands at OMSRITARA. Compare gemstone varieties, designs and spiritual tools for meditation and gifting.",
+        "og_url": "https://www.omsritara.in/categories/healing-sticks-and-towers",
+        "og_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "og_image_alt": "OMSRITARA spiritual products category banner",
+        "og_image_type": "image/jpeg",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Crystal Towers & Healing Wands Online India | OMSRITARA",
+        "twitter_description": "Explore natural crystal towers and healing wands at OMSRITARA. Compare gemstone varieties, designs and spiritual tools for meditation and gifting.",
+        "twitter_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "twitter_image_alt": "OMSRITARA spiritual products category banner",
+        "image_src": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "schema": {
+            "name": "Crystal Tower and Spiritual Energy Wand Collection",
+            "description": "Explore natural crystal towers, healing sticks and energy wands in different gemstone varieties, shapes and finishes for meditation, spiritual practices and personal collections.",
+            "itemListName": "Healing Crystal Towers and Energy Wands",
+            "items": [
+                "HEMATITE HEALING STICK",
+                "CLEAR QUARTZ HEALING STICK",
+                "AMETHYST HEALING STICK",
+                "JADE HEALING STICK",
+                "GREEN AVENTURINE HEALING STICK",
+                "AGATE TOWER HEALING STICK",
+                "ROSE QUARTZ TOWER"
+            ]
+        },
+        "schemas": [
+            {
+                "@context": "https://schema.org",
+                "@type": "CollectionPage",
+                "@id": "https://www.omsritara.in/categories/healing-sticks-and-towers#collection",
+                "url": "https://www.omsritara.in/categories/healing-sticks-and-towers",
+                "name": "Crystal Tower and Spiritual Energy Wand Collection",
+                "headline": "Healing Crystal Towers and Energy Wands",
+                "description": "Explore natural crystal towers, healing sticks and energy wands in different gemstone varieties, shapes and finishes for meditation, spiritual practices and personal collections.",
+                "inLanguage": "en-IN",
+                "isPartOf": {
+                    "@type": "WebSite",
+                    "@id": "https://www.omsritara.in/#website",
+                    "name": "OMSRITARA",
+                    "url": "https://www.omsritara.in/"
+                },
+                "publisher": {
+                    "@type": "Organization",
+                    "@id": "https://www.omsritara.in/#organization",
+                    "name": "Anandat Bhavati Private Limited",
+                    "url": "https://www.omsritara.in/"
+                },
+                "breadcrumb": {
+                    "@id": "https://www.omsritara.in/categories/healing-sticks-and-towers#breadcrumb"
+                },
+                "mainEntity": {
+                    "@id": "https://www.omsritara.in/categories/healing-sticks-and-towers#itemlist"
+                }
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "ItemList",
+                "@id": "https://www.omsritara.in/categories/healing-sticks-and-towers#itemlist",
+                "name": "Healing Crystal Towers and Energy Wands",
+                "url": "https://www.omsritara.in/categories/healing-sticks-and-towers",
+                "description": "Explore natural crystal towers, healing sticks and energy wands in different gemstone varieties, shapes and finishes at OMSRITARA.",
+                "numberOfItems": 7,
+                "itemListOrder": "https://schema.org/ItemListUnordered",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "item": {
+                            "@type": "Product",
+                            "name": "HEMATITE HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "item": {
+                            "@type": "Product",
+                            "name": "CLEAR QUARTZ HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "item": {
+                            "@type": "Product",
+                            "name": "AMETHYST HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 4,
+                        "item": {
+                            "@type": "Product",
+                            "name": "JADE HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 5,
+                        "item": {
+                            "@type": "Product",
+                            "name": "GREEN AVENTURINE HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 6,
+                        "item": {
+                            "@type": "Product",
+                            "name": "AGATE TOWER HEALING STICK",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 7,
+                        "item": {
+                            "@type": "Product",
+                            "name": "ROSE QUARTZ TOWER",
+                            "brand": {
+                                "@type": "Brand",
+                                "name": "OMSRITARA"
+                            },
+                            "offers": {
+                                "@type": "Offer",
+                                "price": "3000",
+                                "priceCurrency": "INR"
+                            }
+                        }
+                    }
+                ]
+            },
+            {
+                "@context": "https://schema.org",
+                "@type": "BreadcrumbList",
+                "@id": "https://www.omsritara.in/categories/healing-sticks-and-towers#breadcrumb",
+                "itemListElement": [
+                    {
+                        "@type": "ListItem",
+                        "position": 1,
+                        "name": "Home",
+                        "item": "https://www.omsritara.in/"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 2,
+                        "name": "Categories",
+                        "item": "https://www.omsritara.in/categories"
+                    },
+                    {
+                        "@type": "ListItem",
+                        "position": 3,
+                        "name": "Healing Crystal Towers and Energy Wands",
+                        "item": "https://www.omsritara.in/categories/healing-sticks-and-towers"
+                    }
+                ]
+            }
+        ],
+        "h1": "Healing Crystal Towers and Energy Wands online shop India",
+        "content_html": "<div class=\"space-y-6 text-gray-700 leading-relaxed\"><p class=\"text-base md:text-lg text-gray-600\">Healing crystal towers online Chennai and energy wands combine natural beauty, traditional symbolism and mindful practices for personal spiritual collections. From decorative crystal points to Reiki wands, explore different stone varieties, finishes and designs to find pieces that suit your interests, space and budget.</p><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Explore the Meaning and Uses of Healing Crystal Towers India</h2><p class=\"mb-3\">A crystal tower features a broad base and pointed top, traditionally associated with focus and intention in spiritual practices. Those exploring healing crystal towers for meditation spaces can choose designs that complement their meditation area, desk or personal altar.</p><p>Available in different minerals, colours and finishes, these towers carry traditional spiritual associations based on personal beliefs rather than scientifically established healing effects.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Choose Healing Crystal Towers chennai for a Spiritual Collection</h2><p>A crystal tower can serve as a visual reminder of intentions such as calmness, gratitude or self-reflection. When browsing healing crystal towers for home meditation, consider the display space, colour and natural pattern.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Discover Crystal Towers Online India for Different Spaces</h2><p>Compact towers can complement bedside tables, while larger designs may suit meditation corners. Customers exploring crystal towers online India for home décor can compare dimensions, patterns and stability before purchasing.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Find Crystal Wands for Meditation and Energy Practices</h2><p class=\"mb-3\">Crystal wands feature elongated designs with rounded, tapered or pointed ends. Some practitioners incorporate them into Reiki sessions, intention-setting and personal energy-work routines. Their traditional uses depend on individual beliefs and are not a substitute for professional healthcare.</p><p>When considering crystal wands shop chennai for Reiki practice, compare the design, finish and grip to find a piece suitable for your intended use.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Compare Crystal Wands Online India for Meditation Use</h2><p>Wand designs vary according to individual preferences and practices. Those looking for crystal wands in chennai with smooth finishing can compare surface texture, shape and product details before choosing.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Select Healing Crystals Online shop chennai for a Mindful Routine</h3><p>Crystals can complement personal routines involving journaling, meditation, breathwork or prayer. Shoppers exploring healing crystals online chennai for meditation routines can consider stone varieties, traditional associations and appearance.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Explore Crystal Wands Online India for Meditation and Reiki Practices</h3><p>Discover crystal wands in different stone varieties, shapes and finishes for meditation and personal spiritual practices. When exploring crystal wands online chennai, compare their designs, dimensions and material details to find a piece that suits your preferences and intended use.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Understand Natural Crystal Towers online India, Stone Types &amp; Finishes</h3><p class=\"mb-3\">Natural minerals develop through geological processes, resulting in variations in colour, transparency and surface patterns. Polished towers offer smooth finishes, while raw crystal points retain more of their natural texture.</p><p class=\"mb-3\">When exploring a natural crystal tower store in chennai , review product descriptions to understand the stone's natural condition and any treatments or enhancements.</p><p class=\"font-semibold mb-2\">Compare these important product details before purchasing:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li><strong>Mineral identity:</strong> Check the stated gemstone variety.</li><li><strong>Finish:</strong> Explore polished gemstone towers and raw crystal points.</li><li><strong>Shape:</strong> Compare crystal points, crystal obelisks and different crystal shapes and sizes.</li><li><strong>Stability:</strong> Check dimensions and base support.</li></ul></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Browse Natural Crystal Towers online for Gemstone Collection</h3><p>Combine different colours, textures and mineral varieties to create a distinctive collection. When selecting a natural crystal towers collection in chennai, consider how each piece complements your existing collection.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Explore Healing Crystals Online shop India for Your Spiritual Collection</h3><p>Discover quartz, amethyst, rose quartz and other natural gemstones for your personal collection. When exploring healing crystals online India, compare different stone varieties, colours and designs to find pieces that match your preferences and budget.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Choosing Crystal Wands Online India and Crystal Energy Tools</h4><p class=\"mb-3\">Choose wands according to your preferred practice, design and handling comfort. Before purchasing crystal wands online chennai for personal energy work, review the dimensions and care instructions.</p><p>Other crystal energy tools include palm stones, spheres, clusters and small points that can complement spiritual meditation tools and personal collections.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Compare Healing Crystals Online Chennai by Variety &amp; Price</h4><p class=\"mb-3\">When exploring a healing crystals shop in chennai, compare stone varieties, sizes and craftsmanship. Quartz, amethyst, rose quartz and other healing gemstones offer different colours and traditional associations, making individual product descriptions important when choosing.</p><p class=\"font-semibold mb-2\">Before purchasing, consider:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li><strong>Crystal tower price:</strong> Compare sizes, stone varieties and finishes.</li><li><strong>Crystal wand price:</strong> Consider the material, length and workmanship.</li><li><strong>Product information:</strong> Review measurements, weight and included accessories.</li><li><strong>Budget:</strong> Select products that suit your intended use and spending range.</li></ul><p>Customers looking to buy natural crystal towers for gifting or display can explore different varieties and choose a suitable design and size.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Explore Crystal Towers Online India for Thoughtful Gifting</h4><p class=\"mb-3\">Crystal towers and polished wands can make thoughtful gifts for people interested in minerals, meditation and spiritual décor. When browsing crystal towers online India for meaningful gifts, consider the recipient's preferred colours and gemstone interests.</p><p>Customers exploring crystal towers online shop India can compare different designs and finishes, while natural crystal towers for a distinctive gift offer individual mineral patterns and natural variations.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Care for Your Crystal Collection</h4><p class=\"mb-3\">Gentle cleaning helps maintain the appearance of crystal collections. Since some minerals are sensitive to water, sunlight and cleaning chemicals, follow stone-specific care instructions. Use a soft, dry cloth where appropriate.</p><p class=\"font-semibold mb-2\">For crystal care and cleansing:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li>Protect delicate points from hard surfaces.</li><li>Store pieces separately to prevent scratches.</li><li>Limit sunlight exposure for light-sensitive minerals.</li><li>Follow the recommended cleaning method for each stone.</li></ul><p>Explore healing crystal towers for a growing collection for meditation and healing crystals store chennai for a personal practice according to your interests and budget. These pieces can complement personal reflection and spiritual routines, although their healing claims are not scientifically established.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Display Healing Crystal Towers with Care and Intention</h4><p>Place your tower on a stable surface in a meditation corner or personal altar. Combine it with meaningful objects such as a journal or candle to create a space for reflection. Choose healing crystal towers for a focused meditation space that complement your surroundings.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Explore Natural Crystal Towers in Chennai for Your Personal Collection</h4><p>Whether you are comparing healing crystal towers for a growing collection, selecting crystal wands online India for meditation, or browsing healing crystals online India for a personal practice, choose with clear expectations. Crystal tools can complement reflection and spiritual routines, while their healing claims remain matters of belief rather than established medical evidence.</p></div></div>",
+        "sections": [
+            {
+                "level": "h1",
+                "heading": "Healing Crystal Towers and Energy Wands online shop India",
+                "paragraphs": [
+                    "Healing crystal towers online Chennai and energy wands combine natural beauty, traditional symbolism and mindful practices for personal spiritual collections. From decorative crystal points to Reiki wands, explore different stone varieties, finishes and designs to find pieces that suit your interests, space and budget."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Explore the Meaning and Uses of Healing Crystal Towers India",
+                "paragraphs": [
+                    "A crystal tower features a broad base and pointed top, traditionally associated with focus and intention in spiritual practices. Those exploring healing crystal towers for meditation spaces can choose designs that complement their meditation area, desk or personal altar.",
+                    "Available in different minerals, colours and finishes, these towers carry traditional spiritual associations based on personal beliefs rather than scientifically established healing effects."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Choose Healing Crystal Towers chennai for a Spiritual Collection",
+                "paragraphs": [
+                    "A crystal tower can serve as a visual reminder of intentions such as calmness, gratitude or self-reflection. When browsing healing crystal towers for home meditation, consider the display space, colour and natural pattern."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Discover Crystal Towers Online India for Different Spaces",
+                "paragraphs": [
+                    "Compact towers can complement bedside tables, while larger designs may suit meditation corners. Customers exploring crystal towers online India for home décor can compare dimensions, patterns and stability before purchasing."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Find Crystal Wands for Meditation and Energy Practices",
+                "paragraphs": [
+                    "Crystal wands feature elongated designs with rounded, tapered or pointed ends. Some practitioners incorporate them into Reiki sessions, intention-setting and personal energy-work routines. Their traditional uses depend on individual beliefs and are not a substitute for professional healthcare.",
+                    "When considering crystal wands shop chennai for Reiki practice, compare the design, finish and grip to find a piece suitable for your intended use."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Compare Crystal Wands Online India for Meditation Use",
+                "paragraphs": [
+                    "Wand designs vary according to individual preferences and practices. Those looking for crystal wands in chennai with smooth finishing can compare surface texture, shape and product details before choosing."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Select Healing Crystals Online shop chennai for a Mindful Routine",
+                "paragraphs": [
+                    "Crystals can complement personal routines involving journaling, meditation, breathwork or prayer. Shoppers exploring healing crystals online chennai for meditation routines can consider stone varieties, traditional associations and appearance."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Explore Crystal Wands Online India for Meditation and Reiki Practices",
+                "paragraphs": [
+                    "Discover crystal wands in different stone varieties, shapes and finishes for meditation and personal spiritual practices. When exploring crystal wands online chennai, compare their designs, dimensions and material details to find a piece that suits your preferences and intended use."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Understand Natural Crystal Towers online India, Stone Types & Finishes",
+                "paragraphs": [
+                    "Natural minerals develop through geological processes, resulting in variations in colour, transparency and surface patterns. Polished towers offer smooth finishes, while raw crystal points retain more of their natural texture.",
+                    "When exploring a natural crystal tower store in chennai , review product descriptions to understand the stone's natural condition and any treatments or enhancements."
+                ],
+                "subheading": "Compare these important product details before purchasing:",
+                "items": [
+                    "Mineral identity: Check the stated gemstone variety.",
+                    "Finish: Explore polished gemstone towers and raw crystal points.",
+                    "Shape: Compare crystal points, crystal obelisks and different crystal shapes and sizes.",
+                    "Stability: Check dimensions and base support."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Browse Natural Crystal Towers online for Gemstone Collection",
+                "paragraphs": [
+                    "Combine different colours, textures and mineral varieties to create a distinctive collection. When selecting a natural crystal towers collection in chennai, consider how each piece complements your existing collection."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Explore Healing Crystals Online shop India for Your Spiritual Collection",
+                "paragraphs": [
+                    "Discover quartz, amethyst, rose quartz and other natural gemstones for your personal collection. When exploring healing crystals online India, compare different stone varieties, colours and designs to find pieces that match your preferences and budget."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Choosing Crystal Wands Online India and Crystal Energy Tools",
+                "paragraphs": [
+                    "Choose wands according to your preferred practice, design and handling comfort. Before purchasing crystal wands online chennai for personal energy work, review the dimensions and care instructions.",
+                    "Other crystal energy tools include palm stones, spheres, clusters and small points that can complement spiritual meditation tools and personal collections."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Compare Healing Crystals Online Chennai by Variety & Price",
+                "paragraphs": [
+                    "When exploring a healing crystals shop in chennai, compare stone varieties, sizes and craftsmanship. Quartz, amethyst, rose quartz and other healing gemstones offer different colours and traditional associations, making individual product descriptions important when choosing."
+                ],
+                "subheading": "Before purchasing, consider:",
+                "items": [
+                    "Crystal tower price: Compare sizes, stone varieties and finishes.",
+                    "Crystal wand price: Consider the material, length and workmanship.",
+                    "Product information: Review measurements, weight and included accessories.",
+                    "Budget: Select products that suit your intended use and spending range."
+                ],
+                "closingParagraph": "Customers looking to buy natural crystal towers for gifting or display can explore different varieties and choose a suitable design and size."
+            },
+            {
+                "level": "h4",
+                "heading": "Explore Crystal Towers Online India for Thoughtful Gifting",
+                "paragraphs": [
+                    "Crystal towers and polished wands can make thoughtful gifts for people interested in minerals, meditation and spiritual décor. When browsing crystal towers online India for meaningful gifts, consider the recipient's preferred colours and gemstone interests.",
+                    "Customers exploring crystal towers online shop India can compare different designs and finishes, while natural crystal towers for a distinctive gift offer individual mineral patterns and natural variations."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Care for Your Crystal Collection",
+                "paragraphs": [
+                    "Gentle cleaning helps maintain the appearance of crystal collections. Since some minerals are sensitive to water, sunlight and cleaning chemicals, follow stone-specific care instructions. Use a soft, dry cloth where appropriate."
+                ],
+                "subheading": "For crystal care and cleansing:",
+                "items": [
+                    "Protect delicate points from hard surfaces.",
+                    "Store pieces separately to prevent scratches.",
+                    "Limit sunlight exposure for light-sensitive minerals.",
+                    "Follow the recommended cleaning method for each stone."
+                ],
+                "closingParagraph": "Explore healing crystal towers for a growing collection for meditation and healing crystals store chennai for a personal practice according to your interests and budget. These pieces can complement personal reflection and spiritual routines, although their healing claims are not scientifically established."
+            },
+            {
+                "level": "h4",
+                "heading": "Display Healing Crystal Towers with Care and Intention",
+                "paragraphs": [
+                    "Place your tower on a stable surface in a meditation corner or personal altar. Combine it with meaningful objects such as a journal or candle to create a space for reflection. Choose healing crystal towers for a focused meditation space that complement your surroundings."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Explore Natural Crystal Towers in Chennai for Your Personal Collection",
+                "paragraphs": [
+                    "Whether you are comparing healing crystal towers for a growing collection, selecting crystal wands online India for meditation, or browsing healing crystals online India for a personal practice, choose with clear expectations. Crystal tools can complement reflection and spiritual routines, while their healing claims remain matters of belief rather than established medical evidence."
+                ]
+            }
+        ]
     },
     {
         "name": "combo-offers",
@@ -3798,21 +4467,273 @@
     {
         "name": "rudraksha",
         "slug": "rudraksha",
-        "seo_title": "Original Rudraksha Beads, Malas & Bracelets Online | Omsritara",
-        "seo_description": "Shop 100% original, spiritually energized Rudraksha beads, malas, and bracelets for spiritual protection, peace, and meditation. Certified authentic Rudraksha at Omsritara.",
-        "seo_keywords": "original rudraksha, authentic rudraksha mala, 5 mukhi rudraksha, energized rudraksha beads, rudraksha bracelet online, spiritual rudraksha chennai, Omsritara rudraksha",
-        "banner_image": "https://www.omsritara.in/banner2.jpg",
-        "category_image": "https://www.omsritara.in/banner2.jpg",
-        "pageTitle": "Original Rudraksha Beads, Malas & Bracelets Online",
+        "seo_title": "Rudraksha Malas, Prayer Beads & Bracelets | OMSRITARA",
+        "seo_description": "Explore Rudraksha beads, traditional prayer malas and spiritual bracelets at OMSRITARA. Compare Mukhi varieties, designs and online options in India.",
+        "seo_keywords": "Rudraksha beads & mala online, Rudraksha bracelet online, buy original Rudraksha beads, 5 Mukhi Rudraksha, 7 Mukhi Rudraksha, Rudraksha beads online India, original Rudraksha beads, natural Rudraksha beads, Rudraksha prayer beads, Panchmukhi Rudraksha, Ek Mukhi Rudraksha, Gauri Shankar Rudraksha, Rudraksha japa mala, 108 beads Rudraksha mala, Rudraksha meditation beads, Rudraksha wrist mala, Rudraksha neck mala, Rudraksha bead necklace, Rudraksha jewellery, Rudraksha accessories, Rudraksha bead varieties, different Mukhi Rudraksha, Nepali Rudraksha beads, Indonesian Rudraksha beads, Rudraksha bead sizes, Rudraksha mala designs, Rudraksha bracelet designs, certified Rudraksha beads, Rudraksha authenticity, Rudraksha mala price, Rudraksha bracelet price, meditation prayer beads, traditional spiritual beads, spiritual jewellery collection, Rudraksha care instructions, how to wear Rudraksha mala, how to identify original Rudraksha, Rudraksha beads Chennai, Rudraksha mala Chennai, Rudraksha bracelet Chennai, Rudraksha shop Chennai",
+        "banner_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "category_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "pageTitle": "Rudraksha Beads, Malas & Bracelets Online in Chennai",
+        "canonical_url": "https://www.omsritara.in/categories/rudraksha",
+        "robots": "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1",
+        "og_type": "website",
+        "og_locale": "en_IN",
+        "og_site_name": "OMSRITARA",
+        "og_title": "Rudraksha Malas, Prayer Beads & Bracelets | OMSRITARA",
+        "og_description": "Explore Rudraksha beads, traditional prayer malas and spiritual bracelets at OMSRITARA. Compare Mukhi varieties, designs and online options in India.",
+        "og_url": "https://www.omsritara.in/categories/rudraksha",
+        "og_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "og_image_alt": "OMSRITARA spiritual products category banner",
+        "twitter_card": "summary_large_image",
+        "twitter_title": "Rudraksha Malas, Prayer Beads & Bracelets | OMSRITARA",
+        "twitter_description": "Explore Rudraksha beads, traditional prayer malas and spiritual bracelets at OMSRITARA. Compare Mukhi varieties, designs and online options in India.",
+        "twitter_image": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
+        "twitter_image_alt": "OMSRITARA spiritual products category banner",
+        "image_src": "https://www.omsritara.in/_next/static/media/catAb.01374cc6.jpg",
         "schema": {
-            "name": "Original Rudraksha Collection",
-            "description": "Explore 100% original, spiritually energized Rudraksha beads, malas, and bracelets for spiritual protection, peace, and meditation. Certified authentic Rudraksha at Omsritara.",
-            "itemListName": "Rudraksha Collection",
+            "name": "Rudraksha Beads, Malas and Spiritual Bracelets",
+            "description": "Explore Rudraksha beads, traditional prayer malas, Mukhi varieties and spiritual bracelets at OMSRITARA. Compare designs, bead sizes and product details for your personal spiritual collection.",
+            "itemListName": "Rudraksha Products",
             "items": [
-                "Rudraksha Mala",
-                "Rudraksha Bracelet",
-                "5 Mukhi Rudraksha"
+                "Rudraksha Magnet Bracelet",
+                "Sid Bracelet",
+                "Sid Mala",
+                "Navagraha Bracelet",
+                "Health Kavatch",
+                "Saraswathi Kavatch",
+                "Lakshmi Kavatch - Big",
+                "Lakshmi Kavatch - Small"
             ]
-        }
+        },
+        "schemas": [
+            {
+                "@context": "https://schema.org",
+                "@graph": [
+                    {
+                        "@type": "CollectionPage",
+                        "@id": "https://www.omsritara.in/categories/rudraksha#collection",
+                        "url": "https://www.omsritara.in/categories/rudraksha",
+                        "name": "Rudraksha Beads, Malas and Spiritual Bracelets",
+                        "headline": "Rudraksha Beads, Malas & Bracelets Online in Chennai",
+                        "description": "Explore Rudraksha beads, traditional prayer malas, Mukhi varieties and spiritual bracelets at OMSRITARA. Compare designs, bead sizes and product details for your personal spiritual collection.",
+                        "inLanguage": "en-IN",
+                        "isPartOf": {
+                            "@type": "WebSite",
+                            "@id": "https://www.omsritara.in/#website",
+                            "name": "OMSRITARA",
+                            "url": "https://www.omsritara.in/"
+                        },
+                        "publisher": {
+                            "@type": "Organization",
+                            "@id": "https://www.omsritara.in/#organization",
+                            "name": "Anandat Bhavati Private Limited",
+                            "url": "https://www.omsritara.in/"
+                        },
+                        "breadcrumb": {
+                            "@id": "https://www.omsritara.in/categories/rudraksha#breadcrumb"
+                        },
+                        "mainEntity": {
+                            "@id": "https://www.omsritara.in/categories/rudraksha#itemlist"
+                        }
+                    },
+                    {
+                        "@type": "BreadcrumbList",
+                        "@id": "https://www.omsritara.in/categories/rudraksha#breadcrumb",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Home",
+                                "item": "https://www.omsritara.in/"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "Rudraksha",
+                                "item": "https://www.omsritara.in/categories/rudraksha"
+                            }
+                        ]
+                    },
+                    {
+                        "@type": "ItemList",
+                        "@id": "https://www.omsritara.in/categories/rudraksha#itemlist",
+                        "name": "Rudraksha Products",
+                        "numberOfItems": 8,
+                        "itemListOrder": "https://schema.org/ItemListOrderAscending",
+                        "itemListElement": [
+                            {
+                                "@type": "ListItem",
+                                "position": 1,
+                                "name": "Rudraksha Magnet Bracelet"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 2,
+                                "name": "Sid Bracelet"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 3,
+                                "name": "Sid Mala"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 4,
+                                "name": "Navagraha Bracelet"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 5,
+                                "name": "Health Kavatch"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 6,
+                                "name": "Saraswathi Kavatch"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 7,
+                                "name": "Lakshmi Kavatch - Big"
+                            },
+                            {
+                                "@type": "ListItem",
+                                "position": 8,
+                                "name": "Lakshmi Kavatch - Small"
+                            }
+                        ]
+                    }
+                ]
+            }
+        ],
+        "h1": "Rudraksha Beads, Malas & Bracelets Online in Chennai",
+        "content_html": "<div class=\"space-y-6 text-gray-700 leading-relaxed\"><p class=\"text-base md:text-lg text-gray-600\">Discover traditional spiritual jewellery made with Rudraksha beads in different Mukhi varieties, sizes and designs. From prayer malas used during japa to everyday bracelets, explore designs connected to long-standing spiritual traditions. Understanding bead varieties, construction and authenticity details can help you choose a suitable piece.</p><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Explore Rudraksha Beads &amp; Mala Online india for Spiritual Use</h2><p class=\"mb-3\">People exploring Rudraksha beads &amp; mala online for daily spiritual routines can compare different varieties and stringing styles before choosing a suitable design.</p><p>Rudraksha malas are traditionally used for mantra repetition, while individual beads and bracelets are popular spiritual accessories. Their significance comes from religious and cultural beliefs, not guaranteed outcomes or medical benefits.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Choose &amp; buy Original Rudraksha Beads Online for Personal Practice</h2><p>When you <a href=\"https://www.omsritara.in/rudraksha\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">buy original Rudraksha beads in chennai</a> for devotional use, review the product description, bead photographs, Mukhi details and available authenticity documentation. Natural variations in shape, texture and size are common, so appearance alone cannot establish authenticity.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Compare 5 Mukhi Rudraksha online India for Everyday Japa</h2><p>The 5 Mukhi Rudraksha is commonly selected for prayer and meditation. Buyers considering 5 Mukhi Rudraksha in Chennai for daily japa can explore malas with suitable bead sizes and comfortable stringing.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Buy a Rudraksha Bracelet Online for Everyday Wear</h2><p>Bracelets offer a convenient way to wear spiritual beads without carrying a full neck mala. If you are comparing a Rudraksha bracelet online for regular use, consider wrist measurement, bead size, knotting and the type of elastic or thread used.</p></div><div class=\"mt-6\"><h2 class=\"text-xl md:text-2xl font-bold text-gray-900 mb-3\">Explore Rudraksha Bracelet Online Chennai Designs for Different Preferences</h2><p>A <a href=\"https://www.omsritara.in/shop\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">Rudraksha bracelet in Chennai</a> collection may feature single-strand, multi-strand and combination designs, with options that include decorative spacers and additional materials. Check the product description to understand the design and materials used.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Understand 7 Mukhi Rudraksha online india &amp; Traditional Significance</h3><p>The 7 Mukhi Rudraksha features seven natural faces, traditionally associated with Goddess Lakshmi and prosperity. Those choosing 7 Mukhi Rudraksha for a spiritual collection should review the stated Mukhi count and available product information.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Buy Original Rudraksha Beads with Better Product Awareness</h3><p class=\"mb-3\">When you buy an Original Rudraksha beads shop in Chennai for a meaningful gift, compare the bead variety, available origin details, size and seller-provided documentation. Check certification details to understand what has been examined and by whom.</p><p class=\"font-semibold mb-2\">Useful details to review include:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li><strong>Mukhi identification:</strong> Review the visible natural lines on the bead.</li><li><strong>Material details:</strong> Confirm the Rudraksha and decorative materials used.</li><li><strong>Bead condition:</strong> Examine clear product photographs.</li><li><strong>Product information:</strong> Check measurements, quantity and included accessories.</li></ul></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">buy 5 Mukhi Rudraksha shop online for Mala and Bracelet Designs</h3><p class=\"mb-3\">A 5 Mukhi Rudraksha is available in prayer malas, wrist malas and necklaces. When choosing <a href=\"https://www.omsritara.in/shopByIntention\" class=\"text-[#a5291b] underline hover:text-[#7f1d1d]\">5 Mukhi Rudraksha in Chennai</a> for a traditional prayer mala, consider the bead count and stringing style for your intended practice.</p><p>A 108-bead Rudraksha mala is commonly used for mantra repetition, while smaller designs offer convenient everyday wearing options. Check the actual bead count before purchasing.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Discover Rudraksha Beads &amp; Mala shop Online in Different Varieties</h3><p class=\"mb-3\">The Rudraksha beads &amp; mala in Chennai selection may include Panchmukhi Rudraksha, Ek Mukhi Rudraksha and Gauri Shankar Rudraksha, depending on availability. Each variety has distinct traditional significance and appearance.</p><p>Nepali Rudraksha beads and Indonesian Rudraksha beads may vary in size and appearance. Check reliable product information to understand their stated origin.</p></div><div class=\"mt-6\"><h3 class=\"text-lg md:text-xl font-bold text-gray-900 mb-3\">Compare &amp; Buy 7 Mukhi Rudraksha Online India &amp; Other Bead Options</h3><p class=\"mb-3\">The 7 Mukhi Rudraksha is one of several different Mukhi Rudraksha varieties available for devotional collections. When comparing 7 Mukhi Rudraksha, review its natural lines, dimensions and available verification details.</p><p>Other options include Ek Mukhi and Gauri Shankar varieties. Compare their descriptions and traditional associations before choosing.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Choose a Rudraksha Bracelet Online India That Fits Comfortably</h4><p class=\"mb-3\">When choosing a Rudraksha bracelet, check the wrist size and whether the design offers an adjustable fit. You can also explore crystal wand online India options for gifting.</p><p>Compare crystal wands online India designs separately from traditional jewellery. Consider the Rudraksha bracelet price in relation to bead count, size and craftsmanship.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Find &amp; Buy Rudraksha Mala Online in Chennai and its Options</h4><p class=\"mb-3\">Customers searching for Rudraksha mala Chennai can compare local availability with online collections. Rudraksha beads &amp; mala online options also allow customers across India to explore different designs.</p><p>When comparing a Rudraksha shop Chennai selection, review the bead varieties, stringing methods and available sizes. Check the store's address, opening hours and product availability before visiting.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Understand Wearing Practices and Rudraksha Care</h4><p class=\"mb-3\">Proper handling helps maintain natural beads. Follow these care suggestions:</p><ul class=\"list-disc pl-5 space-y-1 mb-4\"><li>Keep beads away from chemicals, perfumes and cleaning products.</li><li>Avoid prolonged soaking, especially with thread or elastic designs.</li><li>Store malas separately in a clean pouch.</li><li>Check threads, knots and bracelet fittings periodically.</li><li>Follow care instructions for decorative metals and other materials.</li></ul><p>People researching how to wear Rudraksha mala may follow family customs, religious guidance or personal devotional practices. Learning how to identify original Rudraksha also requires attention to natural features and credible verification rather than relying on simple home tests.</p></div><div class=\"mt-6\"><h4 class=\"text-base md:text-lg font-bold text-gray-900 mb-3\">Build a Meaningful 7 Mukhi Rudraksha in Chennai Jewellery Collection</h4><p>From prayer malas to wrist accessories, Rudraksha designs offer different ways to include traditional spiritual symbols in everyday life. Compare varieties, construction and product details to choose pieces that reflect your beliefs and intended use.</p></div></div>",
+        "sections": [
+            {
+                "level": "h1",
+                "heading": "Rudraksha Beads, Malas & Bracelets Online in Chennai",
+                "paragraphs": [
+                    "Discover traditional spiritual jewellery made with Rudraksha beads in different Mukhi varieties, sizes and designs. From prayer malas used during japa to everyday bracelets, explore designs connected to long-standing spiritual traditions. Understanding bead varieties, construction and authenticity details can help you choose a suitable piece."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Explore Rudraksha Beads & Mala Online india for Spiritual Use",
+                "paragraphs": [
+                    "People exploring Rudraksha beads & mala online for daily spiritual routines can compare different varieties and stringing styles before choosing a suitable design.",
+                    "Rudraksha malas are traditionally used for mantra repetition, while individual beads and bracelets are popular spiritual accessories. Their significance comes from religious and cultural beliefs, not guaranteed outcomes or medical benefits."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Choose & buy Original Rudraksha Beads Online for Personal Practice",
+                "paragraphs": [
+                    "When you [buy original Rudraksha beads in chennai](https://www.omsritara.in/rudraksha) for devotional use, review the product description, bead photographs, Mukhi details and available authenticity documentation. Natural variations in shape, texture and size are common, so appearance alone cannot establish authenticity."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Compare 5 Mukhi Rudraksha online India for Everyday Japa",
+                "paragraphs": [
+                    "The 5 Mukhi Rudraksha is commonly selected for prayer and meditation. Buyers considering 5 Mukhi Rudraksha in Chennai for daily japa can explore malas with suitable bead sizes and comfortable stringing."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Buy a Rudraksha Bracelet Online for Everyday Wear",
+                "paragraphs": [
+                    "Bracelets offer a convenient way to wear spiritual beads without carrying a full neck mala. If you are comparing a Rudraksha bracelet online for regular use, consider wrist measurement, bead size, knotting and the type of elastic or thread used."
+                ]
+            },
+            {
+                "level": "h2",
+                "heading": "Explore Rudraksha Bracelet Online Chennai Designs for Different Preferences",
+                "paragraphs": [
+                    "A [Rudraksha bracelet in Chennai](https://www.omsritara.in/shop) collection may feature single-strand, multi-strand and combination designs, with options that include decorative spacers and additional materials. Check the product description to understand the design and materials used."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Understand 7 Mukhi Rudraksha online india & Traditional Significance",
+                "paragraphs": [
+                    "The 7 Mukhi Rudraksha features seven natural faces, traditionally associated with Goddess Lakshmi and prosperity. Those choosing 7 Mukhi Rudraksha for a spiritual collection should review the stated Mukhi count and available product information."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Buy Original Rudraksha Beads with Better Product Awareness",
+                "paragraphs": [
+                    "When you buy an Original Rudraksha beads shop in Chennai for a meaningful gift, compare the bead variety, available origin details, size and seller-provided documentation. Check certification details to understand what has been examined and by whom."
+                ],
+                "subheading": "Useful details to review include:",
+                "items": [
+                    "Mukhi identification: Review the visible natural lines on the bead.",
+                    "Material details: Confirm the Rudraksha and decorative materials used.",
+                    "Bead condition: Examine clear product photographs.",
+                    "Product information: Check measurements, quantity and included accessories."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "buy 5 Mukhi Rudraksha shop online for Mala and Bracelet Designs",
+                "paragraphs": [
+                    "A 5 Mukhi Rudraksha is available in prayer malas, wrist malas and necklaces. When choosing [5 Mukhi Rudraksha in Chennai](https://www.omsritara.in/shopByIntention) for a traditional prayer mala, consider the bead count and stringing style for your intended practice.",
+                    "A 108-bead Rudraksha mala is commonly used for mantra repetition, while smaller designs offer convenient everyday wearing options. Check the actual bead count before purchasing."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Discover Rudraksha Beads & Mala shop Online in Different Varieties",
+                "paragraphs": [
+                    "The Rudraksha beads & mala in Chennai selection may include Panchmukhi Rudraksha, Ek Mukhi Rudraksha and Gauri Shankar Rudraksha, depending on availability. Each variety has distinct traditional significance and appearance.",
+                    "Nepali Rudraksha beads and Indonesian Rudraksha beads may vary in size and appearance. Check reliable product information to understand their stated origin."
+                ]
+            },
+            {
+                "level": "h3",
+                "heading": "Compare & Buy 7 Mukhi Rudraksha Online India & Other Bead Options",
+                "paragraphs": [
+                    "The 7 Mukhi Rudraksha is one of several different Mukhi Rudraksha varieties available for devotional collections. When comparing 7 Mukhi Rudraksha, review its natural lines, dimensions and available verification details.",
+                    "Other options include Ek Mukhi and Gauri Shankar varieties. Compare their descriptions and traditional associations before choosing."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Choose a Rudraksha Bracelet Online India That Fits Comfortably",
+                "paragraphs": [
+                    "When choosing a Rudraksha bracelet, check the wrist size and whether the design offers an adjustable fit. You can also explore crystal wand online India options for gifting.",
+                    "Compare crystal wands online India designs separately from traditional jewellery. Consider the Rudraksha bracelet price in relation to bead count, size and craftsmanship."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Find & Buy Rudraksha Mala Online in Chennai and its Options",
+                "paragraphs": [
+                    "Customers searching for Rudraksha mala Chennai can compare local availability with online collections. Rudraksha beads & mala online options also allow customers across India to explore different designs.",
+                    "When comparing a Rudraksha shop Chennai selection, review the bead varieties, stringing methods and available sizes. Check the store's address, opening hours and product availability before visiting."
+                ]
+            },
+            {
+                "level": "h4",
+                "heading": "Understand Wearing Practices and Rudraksha Care",
+                "paragraphs": [
+                    "Proper handling helps maintain natural beads. Follow these care suggestions:"
+                ],
+                "items": [
+                    "Keep beads away from chemicals, perfumes and cleaning products.",
+                    "Avoid prolonged soaking, especially with thread or elastic designs.",
+                    "Store malas separately in a clean pouch.",
+                    "Check threads, knots and bracelet fittings periodically.",
+                    "Follow care instructions for decorative metals and other materials."
+                ],
+                "closingParagraph": "People researching how to wear Rudraksha mala may follow family customs, religious guidance or personal devotional practices. Learning how to identify original Rudraksha also requires attention to natural features and credible verification rather than relying on simple home tests."
+            },
+            {
+                "level": "h4",
+                "heading": "Build a Meaningful 7 Mukhi Rudraksha in Chennai Jewellery Collection",
+                "paragraphs": [
+                    "From prayer malas to wrist accessories, Rudraksha designs offer different ways to include traditional spiritual symbols in everyday life. Compare varieties, construction and product details to choose pieces that reflect your beliefs and intended use."
+                ]
+            }
+        ]
     }
 ]
